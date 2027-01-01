@@ -1,0 +1,10 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to em6",
+        "description": "Adds New Zealand electricity carbon-intensity data from em6. No API key is required."
+      }
+    }
+  }
+}

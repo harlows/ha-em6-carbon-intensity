@@ -1,0 +1,12 @@
+{
+  "domain": "em6_carbon",
+  "name": "NZ Carbon Intensity (em6)",
+  "codeowners": [
+    "harlows"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/harlows/ha-em6-carbon-intensity",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}
